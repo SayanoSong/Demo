@@ -14,6 +14,7 @@ A React-based web application that calculates distance and travel time between t
 
 - Node.js (v14 or higher recommended)
 - npm or yarn package manager
+- **Global VPN proxy may be required** when running the application, especially if Google Maps API or CORS proxy services are restricted in your region
 
 ## Installation
 

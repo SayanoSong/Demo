@@ -2,6 +2,10 @@
 
 A full-stack order tracking application with Vue 3 + TypeScript frontend and Python FastAPI backend.
 
+> **Important Notes:**
+> - **Global VPN proxy may be required** when running the application, especially if Australia Post API services are restricted in your region
+> - **Australia Post API may experience delays** that could cause request timeouts. If you encounter timeout issues, please retry the request
+
 ## Project Structure
 
 ```
