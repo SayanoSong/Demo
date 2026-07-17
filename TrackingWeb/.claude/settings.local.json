@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pkill -f \"python.*app.py\")",
+      "Bash(python -m uvicorn app.main:app --reload)",
+      "Bash(wmic process *)",
+      "Bash(netstat -ano)",
+      "Bash(findstr \":8000.*LISTENING\")"
+    ]
+  }
+}
